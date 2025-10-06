@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>手动标注 - 文本分词标注系统</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+    <div class="container">
+        <nav class="navbar">
+            <a href="home.html" class="nav-brand">文本分词标注系统</a>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="home.html" class="nav-link">主页</a></li>
+                <li class="nav-item"><a href="auto-segment.html" class="nav-link">自动分词</a></li>
+                <li class="nav-item"><a href="manual-tagging.html" class="nav-link active">手动标注</a></li>
+                <li class="nav-item"><a href="#" id="logout-btn" class="nav-link">退出</a></li>
+            </ul>
+        </nav>
+        
+        <header>
+            <h1>手动标注</h1>
+            <p>基于北京大学计算语言学研究所标准 | 欢迎，<span id="username-display">用户</span></p>
+        </header>
+        
+        <div class="annotation-container">
+            <div class="annotation-panel">
+                <h3>标签选择</h3>
+                <div class="tags-container" id="tags-container">
+                    <div class="tag" data-tag="n">名词 (n)</div>
+                    <div class="tag" data-tag="v">动词 (v)</div>
+                    <div class="tag" data-tag="a">形容词 (a)</div>
+                    <div class="tag" data-tag="d">副词 (d)</div>
+                    <div class="tag" data-tag="p">介词 (p)</div>
+                    <div class="tag" data-tag="c">连词 (c)</div>
+                    <div class="tag" data-tag="e">叹词 (e)</div>
+                    <div class="tag" data-tag="u">助词 (u)</div>
+                </div>
+                
+                <div style="margin-top: 20px;">
+                    <input type="text" id="custom-tag-input" class="form-control" placeholder="自定义标签 (如: nr, ns)">
+                    <button id="add-tag-btn" class="btn btn-block">添加标签</button>
+                </div>
+                
+                <h3 style="margin-top: 20px;">操作</h3>
+                <button id="save-btn" class="btn btn-primary btn-block">保存标注</button>
+                <button id="export-btn" class="btn btn-success btn-block">导出结果</button>
+                <button id="back-btn" class="btn btn-block">返回自动分词</button>
+            </div>
+            
+            <div class="annotation-panel">
+                <h3>标注文本</h3>
+                <div id="segmented-text" class="segmented-text">
+                    <!-- 分词结果将显示在这里 -->
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            <p>文本分词标注系统 © 2025 | 基于北京大学计算语言学研究所标准</p>
+        </footer>
+    </div>
+    
+    <script src="js/auth.js"></script>
+    <script src="js/manual-tagging.js"></script>
+</body>
+</html>
