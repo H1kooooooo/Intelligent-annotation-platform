@@ -65,23 +65,25 @@
 📁 项目结构
 
 
-chinese-segmentation-system/
+text-annotation-system/
 ├── index.html                 # 登录页面
+├── home.html                 # 主页面
 ├── auto-segment.html         # 自动分词页面
 ├── manual-tagging.html       # 手动标注页面
 ├── css/
-│   ├── style.css            # 主样式文件
-│   └── manual-tagging.css   # 标注页面专用样式
+│   ├── style.css           # 通用样式
+│   ├── login.css           # 登录页面样式
+│   └── components.css      # 组件样式
 ├── js/
 │   ├── auth.js              # 用户认证逻辑
+│   ├── home.js             # 主页面逻辑
 │   ├── auto-segment.js      # 自动分词核心逻辑
 │   └── manual-tagging.js    # 手动标注逻辑
 ├── server/                  # 后端服务
 │   ├── app.py              # Flask应用主文件
-│   ├── requirements.txt    # Python依赖
-│   └── README.md           # 服务端说明
-└── assets/                 # 静态资源
-    └── images/             # 图片资源
+│   
+└── README.md           # 服务端说明
+
 
 
 🚀 快速开始
@@ -98,12 +100,11 @@ chinese-segmentation-system/
 
 1. 克隆项目
    git clone <项目地址>
-   cd chinese-segmentation-system
+   cd text-annotation-system
    
 
 2. 启动后端服务
    cd server
-   pip install -r requirements.txt
    python app.py
    
    服务将运行在：http://localhost:5000
